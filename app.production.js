@@ -2,7 +2,7 @@
 const APP_CONFIG = {
   logoPath: './logo.png',
   googleSheetsUrl: 'https://docs.google.com/spreadsheets/d/1VDRVoeQsMRhwC5pcOMM1iNl9oqof_mhiFB0iZK6EdTs/edit?usp=drivesdk',
-  googleSheetsApiUrl: 'PEGA_AQUI_LA_URL_DE_TU_WEB_APP_DE_APPS_SCRIPT',
+  googleSheetsApiUrl: 'https://script.google.com/macros/s/AKfycbzm1cUERfG95hELg6vWbyzo41Z5T4VW6weA31vJWvVIqjCxP3-13Mx2a8wWWv7xRrap/exec',
   apiTimeoutMs: 15000
 };
 
